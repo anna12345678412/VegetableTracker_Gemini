@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Plants Weekly Variety Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div>
+            <h1>Weekly Plant Variety Tracker</h1>
+            <p>Target: Eat 30 distinct plants this week!</p>
+        </div>
+        <div class="week-controls">
+            <label for="weekSelect"><b>Week of:</b></label>
+            <input type="week" id="weekSelect">
+            <button class="btn-export" id="exportBtn">Export Data (CSV)</button>
+        </div>
+    </header>
+
+    <!-- Trending / Less Used Section -->
+    <div class="trending-section">
+        <h3>💡 Try adding these! (Your Least Eaten Plants)</h3>
+        <div id="trendingContainer">Loading history...</div>
+    </div>
+
+    <!-- Interface to Add New Vegetables/Fruits -->
+    <div class="category-block">
+        <h4 style="margin:0 0 10px 0;">✨ Can't find your plant? Add it to your Master List:</h4>
+        <div class="add-custom">
+            <input type="text" id="newPlantName" placeholder="e.g., Purple Sprouting Broccoli">
+            <select id="newPlantCategory">
+                <option value="Vegetables">Vegetables</option>
+                <option value="Fruits">Fruits</option>
+                <option value="Grains">Grains</option>
+                <option value="Legumes">Legumes/Pulses</option>
+                <option value="Nuts/Seeds">Nuts/Seeds</option>
+                <option value="Herbs/Spices">Herbs/Spices</option>
+            </select>
+            <button id="addPlantBtn">Add to Options</button>
+        </div>
+    </div>
+
+    <!-- Plant Tracker Grid -->
+    <div id="categoriesContainer"></div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

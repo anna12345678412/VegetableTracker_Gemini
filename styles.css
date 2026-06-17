@@ -1,0 +1,120 @@
+:root {
+    --bg: #f7f9fa;
+    --card: #ffffff;
+    --primary: #2e7d32;
+    --accent: #f57c00;
+    --text: #2c3e50;
+}
+
+body { 
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+    background-color: var(--bg); 
+    color: var(--text); 
+    margin: 0; 
+    padding: 20px; 
+}
+
+.container { 
+    max-width: 900px; 
+    margin: 0 auto; 
+}
+
+header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-bottom: 20px; 
+    border-bottom: 2px solid #e0e0e0; 
+    padding-bottom: 10px; 
+}
+
+button { 
+    background-color: var(--primary); 
+    color: white; 
+    border: none; 
+    padding: 10px 15px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-weight: bold; 
+}
+
+button:hover { 
+    opacity: 0.9; 
+}
+
+.btn-export { 
+    background-color: #0288d1; 
+}
+
+.category-block { 
+    background: var(--card); 
+    padding: 15px; 
+    margin-bottom: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+}
+
+.category-title { 
+    font-size: 1.2rem; 
+    color: var(--primary); 
+    margin-top: 0; 
+    border-bottom: 1px solid #eee; 
+    padding-bottom: 5px; 
+}
+
+.plant-grid { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 8px; 
+    margin-top: 10px; 
+}
+
+.plant-item { 
+    padding: 6px 12px; 
+    background: #edf2f7; 
+    border-radius: 20px; 
+    cursor: pointer; 
+    user-select: none; 
+    transition: all 0.2s; 
+    font-size: 0.9rem; 
+}
+
+.plant-item.selected { 
+    background: var(--primary); 
+    color: white; 
+}
+
+.trending-section { 
+    background: #fff3e0; 
+    border-left: 5px solid var(--accent); 
+    padding: 15px; 
+    border-radius: 4px; 
+    margin-bottom: 25px; 
+}
+
+.trend-bar { 
+    display: inline-block; 
+    background: #ffe0b2; 
+    margin: 4px; 
+    padding: 4px 8px; 
+    border-radius: 4px; 
+    font-size: 0.85rem; 
+}
+
+.week-controls { 
+    display: flex; 
+    gap: 10px; 
+    align-items: center; 
+}
+
+.add-custom { 
+    display: flex; 
+    gap: 10px; 
+    margin-top: 15px; 
+}
+
+.add-custom input, .add-custom select { 
+    padding: 8px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+}
